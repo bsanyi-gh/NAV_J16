@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<WebUIModel csempeMod="MENU" id="NAV_J16" info="Sorszámtartományok elszámolása" mainDocumentId="NAV_J16" major="1" minor="19" mukodesiMod="NORMAL" name="NAV_J16" templateType="single" tipus="KERELEM" webDefaultLength="4" webInfo="Sorszámtartományok elszámolása" webName="NAV_J16" webOnell="false">
+<WebUIModel csempeMod="MENU" id="NAV_J16" info="Sorszámtartományok elszámolása" mainDocumentId="NAV_J16" major="1" minor="20" mukodesiMod="NORMAL" name="NAV_J16" templateType="single" tipus="KERELEM" webDefaultLength="4" webInfo="Sorszámtartományok elszámolása" webName="NAV_J16" webOnell="false">
     <Form id="NAV_J16" name="NAV_J16" webDefaultLength="4" webInfo="Sorszámtartományok elszámolása" webName="NAV_J16">
         <Assistants>
             <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
@@ -2229,105 +2229,105 @@
             <Msg>Csak azonosítás nélküli belépéskor tölthető. (Hibakód=&lt;187&gt;)</Msg>
         </Message>
         <Message id="2" msgLevel="fatalerror">
-            <CalcId>101000</CalcId>
+            <CalcId>170</CalcId>
             <Msg>[Azonosító adatok] Hibás az időszak!  (Hibakód=&lt;M001&gt;)</Msg>
         </Message>
         <Message id="3" msgLevel="fatalerror">
-            <CalcId>101001</CalcId>
+            <CalcId>11</CalcId>
             <Msg>[Azonosító adatok] A "Volt okmány felhasználás" mező és a "Nem volt okmány felhasználás mező" egyszerre nem jelölhető!  (Hibakód=&lt;M002&gt;)</Msg>
         </Message>
         <Message id="4" msgLevel="fatalerror">
-            <CalcId>101002</CalcId>
+            <CalcId>159</CalcId>
             <Msg>[Azonosító adatok] Az okmány felhasználásáról nyilatkozni kell!  (Hibakód=&lt;M003&gt;)</Msg>
         </Message>
         <Message id="5" msgLevel="fatalerror">
-            <CalcId>101003</CalcId>
+            <CalcId>10</CalcId>
             <Msg>[Azonosító adatok] Vagy az adószám mezőt, vagy az adóazonosító jel mezőt ki kell tölteni.  (Hibakód=&lt;M004&gt;)</Msg>
         </Message>
         <Message id="6" msgLevel="fatalerror">
-            <CalcId>101004</CalcId>
+            <CalcId>179</CalcId>
             <Msg>[Azonosító adatok] "Újraküldés felhívás alapján" jelölésekor a hivatkozott ügyszámot is ki kell tölteni!  (Hibakód=&lt;M005&gt;)</Msg>
         </Message>
         <Message id="7" msgLevel="fatalerror">
-            <CalcId>101005</CalcId>
+            <CalcId>180</CalcId>
             <Msg>[Azonosító adatok] Ha kitöltötte a hivatkozott ügyszámot, akkor az "Újraküldés felhívás alapján" mezőt jelölni kell!  (Hibakód=&lt;M006&gt;)</Msg>
         </Message>
         <Message id="8" msgLevel="fatalerror">
-            <CalcId>101006</CalcId>
-            <CalcId>101007</CalcId>
-            <CalcId>101008</CalcId>
-            <CalcId>101009</CalcId>
-            <CalcId>101010</CalcId>
-            <CalcId>101011</CalcId>
-            <CalcId>101012</CalcId>
-            <CalcId>101013</CalcId>
-            <CalcId>101014</CalcId>
-            <CalcId>101015</CalcId>
-            <CalcId>101016</CalcId>
-            <CalcId>101017</CalcId>
-            <CalcId>101018</CalcId>
-            <CalcId>101019</CalcId>
-            <CalcId>101020</CalcId>
-            <CalcId>101021</CalcId>
-            <CalcId>101022</CalcId>
-            <CalcId>101023</CalcId>
-            <CalcId>101024</CalcId>
-            <CalcId>101025</CalcId>
-            <CalcId>101026</CalcId>
-            <CalcId>101027</CalcId>
-            <CalcId>101028</CalcId>
-            <CalcId>101029</CalcId>
-            <CalcId>101030</CalcId>
-            <CalcId>101031</CalcId>
-            <CalcId>101032</CalcId>
-            <CalcId>101033</CalcId>
-            <CalcId>101034</CalcId>
-            <CalcId>101035</CalcId>
-            <CalcId>101036</CalcId>
-            <CalcId>101037</CalcId>
-            <CalcId>101038</CalcId>
+            <CalcId>100001</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <CalcId>100004</CalcId>
+            <CalcId>100005</CalcId>
+            <CalcId>100006</CalcId>
+            <CalcId>100007</CalcId>
+            <CalcId>100008</CalcId>
+            <CalcId>100009</CalcId>
+            <CalcId>100010</CalcId>
+            <CalcId>100011</CalcId>
+            <CalcId>100012</CalcId>
+            <CalcId>100013</CalcId>
+            <CalcId>100014</CalcId>
+            <CalcId>100015</CalcId>
+            <CalcId>100016</CalcId>
+            <CalcId>100017</CalcId>
+            <CalcId>100018</CalcId>
+            <CalcId>100019</CalcId>
+            <CalcId>100020</CalcId>
+            <CalcId>100021</CalcId>
+            <CalcId>100022</CalcId>
+            <CalcId>100023</CalcId>
+            <CalcId>100024</CalcId>
+            <CalcId>100025</CalcId>
+            <CalcId>100026</CalcId>
+            <CalcId>100027</CalcId>
+            <CalcId>100028</CalcId>
+            <CalcId>100029</CalcId>
+            <CalcId>100030</CalcId>
+            <CalcId>100031</CalcId>
+            <CalcId>100032</CalcId>
+            <CalcId>100033</CalcId>
             <Msg>[Felhasznált okmány sorszámtartományok] Minden adatot kötelező kitölteni!  (Hibakód=&lt;M019&gt;)</Msg>
         </Message>
         <Message id="9" msgLevel="fatalerror">
-            <CalcId>101039</CalcId>
-            <CalcId>101040</CalcId>
-            <CalcId>101041</CalcId>
-            <CalcId>101042</CalcId>
-            <CalcId>101043</CalcId>
-            <CalcId>101044</CalcId>
-            <CalcId>101045</CalcId>
-            <CalcId>101046</CalcId>
-            <CalcId>101047</CalcId>
-            <CalcId>101048</CalcId>
-            <CalcId>101049</CalcId>
-            <CalcId>101050</CalcId>
-            <CalcId>101051</CalcId>
-            <CalcId>101052</CalcId>
-            <CalcId>101053</CalcId>
-            <CalcId>101054</CalcId>
-            <CalcId>101055</CalcId>
-            <CalcId>101056</CalcId>
-            <CalcId>101057</CalcId>
-            <CalcId>101058</CalcId>
-            <CalcId>101059</CalcId>
-            <CalcId>101060</CalcId>
-            <CalcId>101061</CalcId>
-            <CalcId>101062</CalcId>
-            <CalcId>101063</CalcId>
-            <CalcId>101064</CalcId>
-            <CalcId>101065</CalcId>
-            <CalcId>101066</CalcId>
-            <CalcId>101067</CalcId>
-            <CalcId>101068</CalcId>
-            <CalcId>101069</CalcId>
-            <CalcId>101070</CalcId>
-            <CalcId>101071</CalcId>
+            <CalcId>100034</CalcId>
+            <CalcId>100035</CalcId>
+            <CalcId>100036</CalcId>
+            <CalcId>100037</CalcId>
+            <CalcId>100038</CalcId>
+            <CalcId>100039</CalcId>
+            <CalcId>100040</CalcId>
+            <CalcId>100041</CalcId>
+            <CalcId>100042</CalcId>
+            <CalcId>100043</CalcId>
+            <CalcId>100044</CalcId>
+            <CalcId>100045</CalcId>
+            <CalcId>100046</CalcId>
+            <CalcId>100047</CalcId>
+            <CalcId>100048</CalcId>
+            <CalcId>100049</CalcId>
+            <CalcId>100050</CalcId>
+            <CalcId>100051</CalcId>
+            <CalcId>100052</CalcId>
+            <CalcId>100053</CalcId>
+            <CalcId>100054</CalcId>
+            <CalcId>100055</CalcId>
+            <CalcId>100056</CalcId>
+            <CalcId>100057</CalcId>
+            <CalcId>100058</CalcId>
+            <CalcId>100059</CalcId>
+            <CalcId>100060</CalcId>
+            <CalcId>100061</CalcId>
+            <CalcId>100062</CalcId>
+            <CalcId>100063</CalcId>
+            <CalcId>100064</CalcId>
+            <CalcId>100065</CalcId>
+            <CalcId>100066</CalcId>
             <Msg>[Sztornózott okmányok sorszámtartományok] Minden adatot kötelező kitölteni!  (Hibakód=&lt;M028&gt;)</Msg>
         </Message>
         <Message id="10" msgLevel="error">
-            <CalcId>101072</CalcId>
-            <CalcId>100002</CalcId>
-            <CalcId>100003</CalcId>
+            <CalcId>100067</CalcId>
+            <CalcId>100068</CalcId>
+            <CalcId>100069</CalcId>
             <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
         </Message>
         <Message id="11" msgLevel="fatalerror">
@@ -2663,14 +2663,14 @@
             <Msg>[Sztornózott okmány sorszámtartományok] A sztornózott okmányok sorszámát 12 karakter hosszan kell kitölteni!  (Hibakód=&lt;M031&gt;)</Msg>
         </Message>
         <Message id="30" msgLevel="error">
-            <CalcId>100004</CalcId>
-            <CalcId>100010</CalcId>
-            <CalcId>100005</CalcId>
-            <CalcId>100006</CalcId>
-            <CalcId>100007</CalcId>
-            <CalcId>100008</CalcId>
-            <CalcId>100011</CalcId>
-            <CalcId>100009</CalcId>
+            <CalcId>100070</CalcId>
+            <CalcId>100076</CalcId>
+            <CalcId>100071</CalcId>
+            <CalcId>100072</CalcId>
+            <CalcId>100073</CalcId>
+            <CalcId>100074</CalcId>
+            <CalcId>100077</CalcId>
+            <CalcId>100075</CalcId>
             <Msg>A mező kötelezően kitöltendő! (Hibakód=&lt;m001&gt;)</Msg>
         </Message>
         <SearchFieldGroupId>120002</SearchFieldGroupId>
